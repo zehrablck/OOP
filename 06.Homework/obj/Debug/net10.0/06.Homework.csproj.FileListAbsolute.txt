@@ -1,0 +1,16 @@
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\bin\Debug\net10.0\06.Homework.exe
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\bin\Debug\net10.0\06.Homework.deps.json
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\bin\Debug\net10.0\06.Homework.runtimeconfig.json
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\bin\Debug\net10.0\06.Homework.runtimeconfig.dev.json
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\bin\Debug\net10.0\06.Homework.dll
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\bin\Debug\net10.0\06.Homework.pdb
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homework.AssemblyInfoInputs.cache
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homework.AssemblyInfo.cs
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homework.csproj.CoreCompileInputs.cache
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homework.dll
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\refint\06.Homework.dll
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homework.pdb
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homework.genruntimeconfig.cache
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\ref\06.Homework.dll
+C:\Users\Tuff_A15\source\repos\OOP\06.Homework\obj\Debug\net10.0\06.Homew.629B0F4F.Up2Date
