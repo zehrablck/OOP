@@ -1,0 +1,16 @@
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\bin\Debug\net10.0\lab-8.exe
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\bin\Debug\net10.0\lab-8.deps.json
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\bin\Debug\net10.0\lab-8.runtimeconfig.json
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\bin\Debug\net10.0\lab-8.runtimeconfig.dev.json
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\bin\Debug\net10.0\lab-8.dll
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\bin\Debug\net10.0\lab-8.pdb
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.AssemblyInfoInputs.cache
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.AssemblyInfo.cs
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.csproj.CoreCompileInputs.cache
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.dll
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\refint\lab-8.dll
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.pdb
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.genruntimeconfig.cache
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\ref\lab-8.dll
+C:\Users\Tuff_A15\source\repos\OOP\lab-8\obj\Debug\net10.0\lab-8.csproj.Up2Date
